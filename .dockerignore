@@ -1,0 +1,13 @@
+.git
+.github
+.venv
+__pycache__
+*.py[oc]
+.python-version
+.claude
+snapshot.json
+README.md
+Dockerfile
+.dockerignore
+config.yaml
+config.example.yaml

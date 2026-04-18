@@ -1,0 +1,8 @@
+port: 9000
+
+devices:
+  - name: my-outlet
+    id: REPLACE_WITH_DEVICE_ID
+    ip: 192.168.x.x
+    key: REPLACE_WITH_LOCAL_KEY
+    version: 3.5

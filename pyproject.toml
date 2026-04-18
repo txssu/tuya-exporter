@@ -1,0 +1,13 @@
+[project]
+name = "tuya-exporter"
+version = "0.1.0"
+description = "Minimal Prometheus exporter for Tuya smart plugs polled over the local network."
+readme = "README.md"
+requires-python = ">=3.13"
+license = { text = "AGPL-3.0-or-later" }
+authors = [{ name = "txssu", email = "z.ribin20@gmail.com" }]
+dependencies = [
+    "tinytuya>=1.18.0",
+    "prometheus-client>=0.20.0",
+    "pyyaml>=6.0",
+]
